@@ -4,7 +4,8 @@ A simple multi-user chat system built with Python TCP sockets and threads. No ex
 
 ## Demo Video
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/iE_-jHiAeSw?si=zW1OzFr-ZgLJ-Pbe" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+[![Watch Demo](https://img.shields.io/badge/Youtube-Watch%20Demo-red?logo=youtube&logoColor=red)](https://youtu.be/iE_-jHiAeSw) 
+
 
 ## Files
 
